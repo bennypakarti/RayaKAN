@@ -1,2 +1,0 @@
-# RayaKAN
-UI Test RayaKAN
